@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ShopEase</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to ShopEase</h2>
+        <p>Find your favourite products at great prices!</p>
+    </section>
+
+    <main>
+        <section class="shop-section">
+
+    <h2 id="products">Explore Our Products</h2>
+
+    <!-- Search Bar -->
+    <input
+        type="text"
+        id="search"
+        placeholder="Search for products..."
+    >
+
+    <!-- Filters -->
+    <div class="filters">
+
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="accessories">Accessories</option>
+            <option value="fashion">Fashion</option>
+        </select>
+
+        <select id="sort-filter">
+            <option value="default">Sort By</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+        </select>
+
+    </div>
+
+    <!-- Product Display -->
+    <div id="product-list" class="products"></div>
+
+        </section>
+        <section id="cart">
+
+    <h2>Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button id="checkout-btn" onclick="showCheckout()">
+        Proceed to Checkout
+    </button>
+
+</section>
+
+<!-- CHECKOUT SECTION -->
+
+<section id="checkout" style="display:none;">
+
+    <h2>Checkout</h2>
+
+    <div id="order-summary"></div>
+
+    <form id="checkout-form">
+
+        <label>Full Name</label>
+
+        <input
+            type="text"
+            id="customer-name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label>Email Address</label>
+
+        <input
+            type="email"
+            id="customer-email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <button type="submit">Place Order</button>
+
+    </form>
+
+</section>
+
+<!-- ORDER CONFIRMATION -->
+
+<section id="order-confirmation" style="display:none;">
+
+    <h2>🎉 Order Placed Successfully!</h2>
+
+    <p id="confirmation-message"></p>
+
+</section>
+    </main>
+
+    <script src="script.js"></script>
+<footer>
+    <h3>ShopEase</h3>
+    <p>Your favourite products, all in one place.</p>
+    <p>© 2026 ShopEase. All rights reserved.</p>
+</footer>
+</body>
+</html>
